@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nauman Saeed – Software Developer</title>
+<meta name="description" content="Nauman Saeed, software developer and Computer Science graduate. Flutter, React, Node.js and Firebase. Four internships and four shipped projects.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%230f5c5c%22/><text x=%2250%22 y=%2268%22 font-size=%2258%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22sans-serif%22 font-weight=%22700%22>NS</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f2f5f3; --ink:#14232b; --muted:#53656c; --line:#cdd8d4;
+  --accent:#0f5c5c; --accent-ink:#ffffff; --tint:#e3ece8;
+  --display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
+  --body:'IBM Plex Sans','Segoe UI',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+header.top{padding:1.25rem 0;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.mark{font:800 1.25rem var(--display);text-decoration:none;color:var(--ink)}
+nav a{margin-left:1.25rem;color:var(--muted);text-decoration:none;font-weight:500}
+nav a:hover{color:var(--accent)}
+.hero{padding:5rem 0 4rem}
+.status{display:inline-flex;align-items:center;gap:.5rem;font-weight:500;color:var(--accent);margin:0 0 1.25rem}
+.status::before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(15,92,92,.5);animation:pulse 2.4s ease-out 3}
+@keyframes pulse{to{box-shadow:0 0 0 .8rem rgba(15,92,92,0)}}
+h1{font:800 clamp(3.2rem,11vw,7.5rem)/.92 var(--display);letter-spacing:-.035em;margin:0 0 1.5rem}
+.role{font:700 clamp(1.25rem,3vw,1.75rem)/1.25 var(--display);margin:0 0 1rem}
+.lede{max-width:40rem;color:var(--muted);margin:0 0 2rem}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.7rem 1.25rem;border-radius:.5rem;font-weight:500;text-decoration:none;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.primary:hover{background:#0b4747;border-color:#0b4747}
+.btn.ghost{color:var(--accent)}
+.btn.ghost:hover{background:var(--tint)}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+h2{font:700 clamp(1.75rem,4vw,2.25rem)/1.1 var(--display);letter-spacing:-.02em;margin:0 0 2rem}
+h3{font:700 1.3rem/1.25 var(--display);margin:0}
+.grid{display:grid;grid-template-columns:12rem 1fr;gap:1rem 2.5rem}
+.when{color:var(--muted);font-weight:500;padding-top:.2rem}
+.entry{padding-bottom:2rem;margin-bottom:2rem;border-bottom:1px solid var(--line)}
+.entry:last-child{border:0;margin:0;padding:0}
+.org{color:var(--accent);font-weight:500;margin:.15rem 0 .5rem}
+.entry p,.proj p{margin:0;max-width:40rem}
+.tags{list-style:none;padding:0;margin:.75rem 0 0;display:flex;flex-wrap:wrap;gap:.4rem}
+.tags li{background:var(--tint);border-radius:.35rem;padding:.15rem .6rem;font-size:.9rem}
+.proj{padding:1.5rem 0;border-bottom:1px solid var(--line)}
+.proj:first-of-type{padding-top:0}
+.proj-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;margin-bottom:.4rem}
+dl.skills{display:grid;grid-template-columns:12rem 1fr;gap:.9rem 2.5rem;margin:0}
+dl.skills dt{font-weight:500;color:var(--muted)}
+dl.skills dd{margin:0}
+.contact{display:grid;grid-template-columns:1fr auto;gap:2.5rem;align-items:center}
+.contact ul{list-style:none;padding:0;margin:0 0 1.5rem}
+.contact li{margin-bottom:.4rem}
+.qr{text-align:center;font-size:.9rem;color:var(--muted)}
+.qr img{width:9rem;height:9rem;display:block;margin:0 auto .5rem;background:#fff;border:1px solid var(--line);border-radius:.5rem}
+footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+@media (max-width:42rem){
+  .grid,dl.skills,.contact{grid-template-columns:1fr}
+  .grid{gap:.25rem}
+  .hero{padding:3rem 0 2.5rem}
+  nav a{margin:0 1rem 0 0}
+}
+@media (prefers-reduced-motion:reduce){.status::before{animation:none}html{scroll-behavior:auto}}
+@media print{
+  header.top,.btns,nav{display:none}
+  body{background:#fff;font-size:11pt}
+  section,.hero{padding:1.2rem 0}
+  a{color:var(--ink)}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top">Nauman Saeed</a>
+    <nav aria-label="Sections">
+      <a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <p class="status">Open to full-time roles</p>
+    <h1>Nauman Saeed</h1>
+    <p class="role">Software developer for mobile and web applications</p>
+    <p class="lede">I’m a Computer Science graduate from Bahria University. I build apps with Flutter, React, Node.js and Firebase, and I’ve completed four internships across Kuwait and Pakistan.</p>
+    <div class="btns">
+      <a class="btn primary" href="Nauman-Saeed-CV.pdf" download>Download CV</a>
+      <a class="btn ghost" href="https://github.com/naumansaeed0">GitHub</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/nauman-saeed-a1b748222/">LinkedIn</a>
+      <a class="btn ghost" href="mailto:naumansaeed49@gmail.com">Email</a>
+    </div>
+  </div>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <div class="entry grid">
+        <div class="when">Oct – Nov 2026</div>
+        <div>
+          <h3>Flutter Developer Intern</h3>
+          <p class="org">Emstell, Kuwait</p>
+          <p>Built Flutter interfaces, integrated APIs and Firebase, and wrote the technical documentation.</p>
+          <ul class="tags"><li>Flutter</li><li>Firebase</li><li>REST APIs</li></ul>
+        </div>
+      </div>
+      <div class="entry grid">
+        <div class="when">Jan 2025 – Feb 2026</div>
+        <div>
+          <h3>Software Development Intern</h3>
+          <p class="org">Code Ninety, Pakistan</p>
+          <p>Worked on mobile and web features and maintenance across Flutter, Node.js and Django codebases.</p>
+          <ul class="tags"><li>Flutter</li><li>Node.js</li><li>Django</li></ul>
+        </div>
+      </div>
+      <div class="entry grid">
+        <div class="when">Sep – Nov 2024</div>
+        <div>
+          <h3>Software Developer Intern</h3>
+          <p class="org">Fullsend Labs, Islamabad</p>
+          <p>Developed Flutter screens and integrated them with REST APIs.</p>
+          <ul class="tags"><li>Flutter</li><li>REST APIs</li></ul>
+        </div>
+      </div>
+      <div class="entry grid">
+        <div class="when">Jul – Sep 2024</div>
+        <div>
+          <h3>Mobile Developer Intern</h3>
+          <p class="org">PiXiL Apps, Kuwait</p>
+          <p>Implemented Flutter interfaces and app features, and fixed bugs.</p>
+          <ul class="tags"><li>Flutter</li><li>Dart</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <article class="proj">
+        <div class="proj-head"><h3>SetTrack</h3><a href="https://github.com/naumansaeed0">View code on GitHub</a></div>
+        <p>A strength training journal that works offline. It includes analytics, backup, and CSV import and export.</p>
+        <ul class="tags"><li>React</li><li>TypeScript</li><li>Vite</li><li>IndexedDB</li></ul>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h3>Rootwise</h3><a href="https://github.com/naumansaeed0">View code on GitHub</a></div>
+        <p>An indoor plant guide with search and filters, static page generation, and accessibility testing.</p>
+        <ul class="tags"><li>React</li><li>TypeScript</li><li>Vite</li></ul>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h3>Scholar Path</h3><a href="https://github.com/naumansaeed0">View code on GitHub</a></div>
+        <p>A multi-role learning app with AI quiz generation and offline caching.</p>
+        <ul class="tags"><li>Flutter</li><li>Firebase</li><li>Gemini AI</li><li>Hive</li></ul>
+      </article>
+      <article class="proj">
+        <div class="proj-head"><h3>Currency Converter</h3><a href="https://github.com/naumansaeed0">View code on GitHub</a></div>
+        <p>A converter with live exchange rates, historical charts, and unit tests, built on Clean Architecture.</p>
+        <ul class="tags"><li>Flutter</li><li>BLoC</li><li>Clean Architecture</li><li>Dio</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Mobile</dt><dd>Flutter, Dart</dd>
+        <dt>Web</dt><dd>React, TypeScript, JavaScript, HTML, CSS</dd>
+        <dt>Backend</dt><dd>Node.js, Django, Firebase, REST APIs</dd>
+        <dt>Databases</dt><dd>MySQL, MongoDB, Hive, IndexedDB</dd>
+        <dt>Architecture and testing</dt><dd>Clean Architecture, BLoC, Playwright, unit testing</dd>
+        <dt>Tools</dt><dd>Git, GitHub, Postman, Jira, Figma</dd>
+        <dt>Languages</dt><dd>English (professional), Urdu (native)</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <h2>Education and certifications</h2>
+      <div class="grid">
+        <div class="when">Degree</div>
+        <div><h3>Bachelor of Computer Science</h3><p class="org">Bahria University</p></div>
+        <div class="when">Certifications</div>
+        <div>
+          <p>AWS Academy Cloud Web Application Builder</p>
+          <p>AWS Academy Cloud Foundations</p>
+          <p>JavaScript for Beginners</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <div class="contact">
+        <div>
+          <ul>
+            <li>Email: <a href="mailto:naumansaeed49@gmail.com">naumansaeed49@gmail.com</a></li>
+            <li>LinkedIn: <a href="https://www.linkedin.com/in/nauman-saeed-a1b748222/">linkedin.com/in/nauman-saeed-a1b748222</a></li>
+            <li>GitHub: <a href="https://github.com/naumansaeed0">github.com/naumansaeed0</a></li>
+          </ul>
+          <a class="btn primary" href="Nauman-Saeed-CV.pdf" download>Download CV</a>
+        </div>
+        <div class="qr">
+          <img src="qr.svg" alt="QR code linking to this portfolio">
+          Scan to open this page
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Nauman Saeed · Kuwait</div>
+</footer>
+</body>
+</html>
